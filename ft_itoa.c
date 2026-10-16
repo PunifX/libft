@@ -6,7 +6,7 @@
 /*   By: yhanniou <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/16 11:15:01 by yhanniou          #+#    #+#             */
-/*   Updated: 2026/10/16 12:40:54 by yhanniou         ###   ########.fr       */
+/*   Updated: 2026/10/16 14:00:37 by yhanniou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,68 +16,68 @@ char	ft_putnmbr(long n)
 {
 	if (n < 0)
 		n *= -1;
-	else if(n > 9)
-		ft_putnmbr(n / 10);
-	else
-		return (n % 10);
+	return (n % 10);
 }
 
 int	ft_check_lenght(int n)
 {
 	size_t	lenght;
-	
+
 	lenght = 0;
 	if (n <= 0)
 		lenght = 1;
-	return (lenght);	
+	return (lenght);
 }
 
-char	*ft_itoa(int n)
+int	ft_allocation(char *pointer, int n)
 {
-	size_t	lenght;
+	size_t lenght;
 	int	temp_number;
-	size_t	index;
-	char	*pointer;
 
 	temp_number = n;
 	lenght = ft_check_lenght(n);
-	index = 0;
 	while (temp_number != 0)
 	{
 		lenght++;
 		temp_number = temp_number / 10;
 	}
-	pointer = malloc((sizeof( *pointer) * (lenght + 1)));
+	pointer = malloc((sizeof(*pointer) * (lenght + 1)));
+	return (lenght);
+}
+
+char	*ft_itoa(int n)
+{
+	size_t	lenght;
+	char	*pointer;
+
+	lenght = ft_allocation(pointer, n);
 	if (!pointer)
 		return (NULL);
+	pointer[lenght] = '\0';
 	if (n == 0)
-	{
 		pointer[0] = '0';
-		pointer[1] = '\0';
-		return (pointer);
-	}
-	else if (n < 0)
-	{
+	if (n < 0)
 		pointer[0] = '-';
-		index++;
-	}
-	while (index < lenght)
+	lenght--;
+	while (0 < lenght)
 	{
-		pointer[index] = ft_putnmbr(n) + '0';
+		pointer[lenght] = ft_putnmbr(n) + '0';
 		n = n / 10;
-		index++;
+		lenght--;
 	}
-	pointer[index] = '\0';
+	if (n > 0)
+		pointer[lenght] = n + '0';
 	return (pointer);
 }
 
 #include <stdio.h>
 
-int	main()
+int	main(void)
 {
 	char	*pointer;
 
-	pointer = ft_itoa(676767);
+	pointer = ft_itoa(10);
 	printf("%s",pointer);
-
+	free(pointer);
+	pointer = NULL;
 }
