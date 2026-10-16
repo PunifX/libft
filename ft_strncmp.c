@@ -1,0 +1,28 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_strncmp.c                                       :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: yhanniou <marvin@42.fr>                    +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/10/14 08:42:30 by yhanniou          #+#    #+#             */
+/*   Updated: 2026/10/14 08:57:37 by yhanniou         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+#include <stddef.h>
+int	ft_strncmp( const char * str1, const char * str2, size_t num)
+{
+	size_t	index;
+
+	index = 0;
+	while (index < num && str1[index] && str2[index])
+	{
+		if ((unsigned char)str1[index] == (unsigned char)str2[index])
+			index++;
+		else
+			return ((unsigned char)str1[index] - (unsigned char)str2[index]);
+	}
+	if (index == num)
+		return (0);
+	return ((unsigned char)str1[index] - (unsigned char)str2[index]);
+}
