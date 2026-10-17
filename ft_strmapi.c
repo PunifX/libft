@@ -11,8 +11,7 @@ char *ft_strmapi(char const *s, char (*f)(unsigned int, char))
     index = 0;
     if (!pointer)
         return (NULL);
-    
-    while (pointer[index])
+    while (index < lenght)
     {
         pointer[index] = f(index,s[index]);
         index++;
@@ -27,7 +26,7 @@ char   f(unsigned int i, char c)
         c = 'e';
     if (c == 's')
         c = 'm';
-
+    return (c);
 }
 
 int main()
@@ -37,4 +36,6 @@ int main()
 
     pointer = ft_strmapi(buffer,f);
     printf("%s",pointer);
+    free(pointer);
+    pointer = NULL;
 }
