@@ -29,10 +29,10 @@ int	ft_check_lenght(int n)
 	return (lenght);
 }
 
-int	ft_allocation(char *pointer, int n)
+int	ft_lenght_calculation(int n)
 {
-	size_t lenght;
-	int	temp_number;
+	size_t	lenght;
+	int		temp_number;
 
 	temp_number = n;
 	lenght = ft_check_lenght(n);
@@ -41,7 +41,6 @@ int	ft_allocation(char *pointer, int n)
 		lenght++;
 		temp_number = temp_number / 10;
 	}
-	pointer = malloc((sizeof(*pointer) * (lenght + 1)));
 	return (lenght);
 }
 
@@ -50,7 +49,8 @@ char	*ft_itoa(int n)
 	size_t	lenght;
 	char	*pointer;
 
-	lenght = ft_allocation(pointer, n);
+	lenght = ft_lenght_calculation(n);
+	pointer = malloc((sizeof(*pointer) * (lenght + 1)));
 	if (!pointer)
 		return (NULL);
 	pointer[lenght] = '\0';
@@ -76,7 +76,7 @@ int	main(void)
 {
 	char	*pointer;
 
-	pointer = ft_itoa(10);
+	pointer = ft_itoa(-2147483338);
 	printf("%s",pointer);
 	free(pointer);
 	pointer = NULL;

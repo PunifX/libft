@@ -13,8 +13,8 @@
 #ifndef	LIBFT_H_
 #define	LIBFT_H_
 
-#include <stddef.h>
 #include <stdlib.h>
+#include <stdio.h>
 
 size_t	ft_strlen(const char *s);
 char	*ft_strjoin(char const *s1, char const *s2);
