@@ -19,7 +19,7 @@ char *ft_strmapi(char const *s, char (*f)(unsigned int, char))
     pointer[lenght] = '\0';
     return (pointer);
 }
-
+/*
 char   f(unsigned int i, char c)
 {
     if (c == 'a')
@@ -38,4 +38,4 @@ int main()
     printf("%s",pointer);
     free(pointer);
     pointer = NULL;
-}
+}*/
