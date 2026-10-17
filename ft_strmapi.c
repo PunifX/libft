@@ -10,18 +10,23 @@ char *ft_strmapi(char const *s, char (*f)(unsigned int, char))
     pointer = malloc (sizeof( *pointer) * (lenght + 1));
     index = 0;
     if (!pointer)
-        retunr (NULL);
-    pointer[lenght] = '\0';
+        return (NULL);
+    
     while (pointer[index])
     {
         pointer[index] = f(index,s[index]);
         index++;
     }
+    pointer[lenght] = '\0';
     return (pointer);
 }
 
-void   f(unsigned int, char)
+char   f(unsigned int i, char c)
 {
+    if (c == 'a')
+        c = 'e';
+    if (c == 's')
+        c = 'm';
 
 }
 
@@ -30,6 +35,6 @@ int main()
     char    *pointer;
     char buffer[] = "yassine";
 
-    pointer = ft_strmapi(buffer,);
+    pointer = ft_strmapi(buffer,f);
     printf("%s",pointer);
 }
