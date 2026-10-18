@@ -39,5 +39,6 @@ void	ft_putstr_fd(char *s, int fd);
 void	ft_putendl_fd(char *s, int fd);
 void	ft_putnbr_fd(int n, int fd);\
 t_list	*ft_lstnew(void *content);
+unsigned int	ft_lstsize(t_list *lst);
 
 #endif
