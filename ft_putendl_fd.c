@@ -5,7 +5,7 @@ void ft_putendl_fd(char *s, int fd)
     ft_putstr_fd(s,fd);
     ft_putchar_fd('\n',fd);
 }
-
+/*
 int main()
 {
     int fd;
@@ -17,4 +17,4 @@ int main()
         ft_putendl_fd(s,fd);
     close(fd);
     return 1;
-}
+}*/
