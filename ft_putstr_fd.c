@@ -11,7 +11,7 @@ void ft_putstr_fd(char *s, int fd)
         index++;
     }
 }
-
+/*
 int main()
 {
     int fd;
@@ -23,3 +23,4 @@ int main()
     close(fd);
     return 1;
 }
+*/
