@@ -14,7 +14,9 @@
 #define	LIBFT_H_
 
 #include <stdlib.h>
+#include <unistd.h>
 #include <stdio.h>
+#include <fcntl.h>
 
 size_t	ft_strlen(const char *s);
 char	*ft_strjoin(char const *s1, char const *s2);
@@ -24,8 +26,9 @@ char	*ft_substr(char const *s, unsigned int start, size_t len);
 char    *strrchr( const char *s, int c);
 char    **ft_split(char const *s, char c);
 char    *ft_itoa(int n);
-char *ft_strmapi(char const *s, char (*f)(unsigned int, char));
-void ft_striteri(char *s, void (*f)(unsigned int, char*));
+char	*ft_strmapi(char const *s, char (*f)(unsigned int, char));
+void	ft_striteri(char *s, void (*f)(unsigned int, char*));
+void	ft_putchar_fd(char c, int fd);
 
 
 typedef struct	s_list
