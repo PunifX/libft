@@ -12,7 +12,7 @@
 
 #include "libft.h"
 
-void	*ft_memmove( void *destination, const void *source, size_t num)
+void	*ft_memmove(void *destination, const void *source, size_t num)
 {
 	size_t				index;
 	unsigned char		*casted_destination;

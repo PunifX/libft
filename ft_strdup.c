@@ -12,7 +12,7 @@
 
 #include "libft.h"
 
-char	*ft_strdup( const char *s)
+char	*ft_strdup(const char *s)
 {
 	size_t	index;
 	size_t	lenght;

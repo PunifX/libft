@@ -25,8 +25,8 @@ char	*ft_strnstr(const char *big, const char *little, size_t len)
 	while (index < len && big[index])
 	{
 		jindex = 0;
-		while ((little[jindex]) && (index + jindex < len)
-			&& (big[index + jindex] == little[jindex]))
+		while ((little[jindex]) && (index + jindex < len) && (big[index
+					+ jindex] == little[jindex]))
 			jindex++;
 		if (!little[jindex])
 			return ((char *)(big + index));

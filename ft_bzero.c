@@ -10,12 +10,14 @@
 /*                                                                            */
 /* ************************************************************************** */
 
+#include "libft.h"
+
 void	ft_bzero(void *string, size_t n)
 {
 	size_t			index;
 	unsigned char	*casted_string;
 
-	casted_string = (unsigned char *) string;
+	casted_string = (unsigned char *)string;
 	index = 0;
 	while (index < n)
 	{

@@ -12,22 +12,22 @@
 
 #include "libft.h"
 
-char	*strrchr( const char *s, int c)
+char	*ft_strrchr(const char *s, int c)
 {
 	int			index;
 	const char	*adress;
-	char						casted_c;
+	char		casted_c;
 
 	index = 0;
 	adress = NULL;
 	casted_c = (char)c;
-	while(s[index])
+	while (s[index])
 	{
-		if(s[index] == casted_c)
+		if (s[index] == casted_c)
 			adress = s + index;
 		index++;
 	}
 	if (casted_c == s[index])
 		return ((char *)s + index);
-	return (char *)adress;
+	return ((char *)adress);
 }

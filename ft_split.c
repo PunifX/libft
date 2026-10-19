@@ -39,7 +39,7 @@ size_t	ft_word_counter(char const *s, char c)
 
 char	*ft_allocating(char const *s, char c, size_t sub_index)
 {
-	size_t		lenght;
+	size_t	lenght;
 
 	lenght = sub_index;
 	while (s[lenght] && s[lenght] != c)

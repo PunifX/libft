@@ -12,39 +12,39 @@
 
 #include "libft.h"
 
-t_list *ft_lstlast(t_list *lst)
+t_list	*ft_lstlast(t_list *lst)
 {
-    if (!lst)
-        return (NULL);
-    while(lst->next)
-        lst = lst->next;
-    return (lst);
+	if (!lst)
+		return (NULL);
+	while (lst->next)
+		lst = lst->next;
+	return (lst);
 }
 /*
-int main()
+int	main(void)
 {
-    char    buffer1[]= "first";
-    char    buffer2[]= "seoncd";
-    char    tbdl[]= "li khass ikon lwl";
-    
+	char    buffer1[]= "first";
+	char    buffer2[]= "seoncd";
+	char    tbdl[]= "li khass ikon lwl";
 
-    t_list  node1;
-    t_list  node2;
-    t_list  node_first;
-    t_list *head = &node1;
-    t_list  *pointer;
 
-    node1.content = buffer1;
-    node1.next = &node2;
+	t_list  node1;
+	t_list  node2;
+	t_list  node_first;
+	t_list *head = &node1;
+	t_list  *pointer;
 
-    node2.content = buffer2;
-    node2.next = &node_first;
+	node1.content = buffer1;
+	node1.next = &node2;
 
-    node_first.content = tbdl;
-    node_first.next = NULL;
+	node2.content = buffer2;
+	node2.next = &node_first;
 
-    pointer = ft_lstlast(NULL);
-    if (!pointer)
-        return (0);
-    printf("%s",(char *)pointer->content);
+	node_first.content = tbdl;
+	node_first.next = NULL;
+
+	pointer = ft_lstlast(NULL);
+	if (!pointer)
+		return (0);
+	printf("%s",(char *)pointer->content);
 }*/

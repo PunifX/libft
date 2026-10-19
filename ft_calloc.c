@@ -12,11 +12,11 @@
 
 #include "libft.h"
 
-void	*ft_calloc( size_t nmemb, size_t size)
+void	*ft_calloc(size_t nmemb, size_t size)
 {
-	size_t	index;
+	size_t			index;
 	unsigned char	*pointer;
-	size_t	total;
+	size_t			total;
 
 	total = size * nmemb;
 	index = 0;
@@ -24,10 +24,10 @@ void	*ft_calloc( size_t nmemb, size_t size)
 		return (NULL);
 	if (total == 0)
 		total = 1;
-	pointer = malloc (total);
+	pointer = malloc(total);
 	if (!pointer)
 		return (NULL);
-	while(index < total)
+	while (index < total)
 	{
 		pointer[index] = 0;
 		index++;

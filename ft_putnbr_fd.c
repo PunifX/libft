@@ -12,34 +12,34 @@
 
 #include "libft.h"
 
-void ft_putnbr_fd(int n, int fd)
+void	ft_putnbr_fd(int n, int fd)
 {
-    if (n == -2147483648)
-    {
-        ft_putstr_fd("-2147483648",fd);
-        return ;
-    }
-    else if (n < 0)
-    { 
-        n *= -1;
-        ft_putchar_fd('-',fd);
-        ft_putnbr_fd(n,fd);
-        return ;
-    }
-    else if (n > 9)
-        ft_putnbr_fd((n / 10), fd);
-    ft_putchar_fd(((n  % 10) + '0'), fd);
+	if (n == -2147483648)
+	{
+		ft_putstr_fd("-2147483648", fd);
+		return ;
+	}
+	else if (n < 0)
+	{
+		n *= -1;
+		ft_putchar_fd('-', fd);
+		ft_putnbr_fd(n, fd);
+		return ;
+	}
+	else if (n > 9)
+		ft_putnbr_fd((n / 10), fd);
+	ft_putchar_fd(((n % 10) + '0'), fd);
 }
 /*
-int main()
+int	main(void)
 {
-    int fd;
+	int fd;
 
-    fd = open ("test.txt", O_CREAT | O_WRONLY , 0644);
-    if (fd >= 0)
-    {
-        ft_putnbr_fd(1,fd);
-        close(fd); 
-    }
-    return 0;
+	fd = open ("test.txt", O_CREAT | O_WRONLY , 0644);
+	if (fd >= 0)
+	{
+		ft_putnbr_fd(1,fd);
+		close(fd);
+	}
+	return (0);
 }*/

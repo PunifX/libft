@@ -12,32 +12,30 @@
 
 #include "libft.h"
 
-void ft_striteri(char *s, void (*f)(unsigned int, char *))
+void	ft_striteri(char *s, void (*f)(unsigned int, char *))
 {
-    size_t  index;
+	size_t	index;
 
-    index = 0;
-    while (s[index])
-    {
-        f(index,s + index);
-        index++;
-    }
+	index = 0;
+	while (s[index])
+	{
+		f(index, s + index);
+		index++;
+	}
 }
 /*
-void f(unsigned int i, char *s)
+void	f(unsigned int i, char *s)
 {
-
-    if (*s == 's')
-        *s = 'L';
-    else if (i == 0)
-        *s = 'B';
-
+	if (*s == 's')
+		*s = 'L';
+	else if (i == 0)
+		*s = 'B';
 }
 
-int main()
+int	main(void)
 {
-    char buffer[] = "yassine";
+	char buffer[] = "yassine";
 
-    ft_striteri(buffer,f);
-    printf("%s",buffer);
+	ft_striteri(buffer,f);
+	printf("%s",buffer);
 }*/
