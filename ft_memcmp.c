@@ -9,7 +9,8 @@
 /*   Updated: 2026/10/14 10:29:41 by yhanniou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-#include <stddef.h>
+
+#include "libft.h"
 
 int	ft_memcmp(const void *s1, const void *s2, size_t n)
 {
@@ -29,9 +30,8 @@ int	ft_memcmp(const void *s1, const void *s2, size_t n)
 	}
 	return (0);
 }
-#include <stdio.h>
-#include <string.h>
 
+/*
 int main ()
 {
   char buffer1[] = "DWgaOtP12df0";
@@ -47,3 +47,4 @@ int main ()
 
   return 0;
 }
+*/

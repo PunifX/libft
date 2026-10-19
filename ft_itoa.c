@@ -70,8 +70,7 @@ char	*ft_itoa(int n)
 	return (pointer);
 }
 
-#include <stdio.h>
-
+/*
 int	main(void)
 {
 	char	*pointer;
@@ -81,3 +80,4 @@ int	main(void)
 	free(pointer);
 	pointer = NULL;
 }
+*/
