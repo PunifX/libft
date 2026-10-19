@@ -12,31 +12,36 @@
 
 #include "libft.h"
 
-t_list	*ft_helper(t_list node, void *(*f)(void *), void (*del)(void *))
+t_list	*ft_lstmap_node(t_list *node, void *(*f)(void *), void (*del)(void *))
 {
-	del(node->content);
+	void	*content;
+	t_list	*new_node;
+
+	content = f(node->content);
+	if (!content)
+		return (NULL);
+	new_node = ft_lstnew(content);
+	if (!new_node)
+	{
+		del(content);
+		return (NULL);
+	}
+	return (new_node);
 }
+
 t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
 {
 	t_list	*new_list;
 	t_list	*node;
-	void	*content;
 
 	new_list = NULL;
 	if (!lst || !f || !del)
 		return (NULL);
 	while (lst)
 	{
-		content = f(lst->content);
-		if (!content)
-		{
-			ft_lstclear(&new_list, del);
-			return (NULL);
-		}
-		node = ft_lstnew(content);
+		node = ft_lstmap_node(lst, f, del);
 		if (!node)
 		{
-			del(content);
 			ft_lstclear(&new_list, del);
 			return (NULL);
 		}
