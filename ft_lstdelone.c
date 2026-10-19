@@ -12,14 +12,14 @@
 
 #include "libft.h"
 
-void ft_lstdelone(t_list *lst, void (*del)(void *))
+void    ft_lstdelone(t_list *lst, void (*del)(void *))
 {
     if (!lst || !del)
         return ;
     del(lst->content);
     free(lst);
 }
-
+/*
 void    del(void *l)
 {
     free(l);
@@ -44,4 +44,4 @@ int main()
     ft_lstdelone(node2,del);
     printf("%u\n",ft_lstsize(head));
     //printf("%s",(char *)node2.next->content);
-}
+}*/
