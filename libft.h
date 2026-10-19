@@ -27,7 +27,6 @@ typedef struct	s_list
 void ft_lstdelone(t_list *lst, void (*del)(void *));
 int	ft_toupper( int c);
 int	ft_tolower( int c);
-char	*ft_strdup( const char *s);
 size_t	strlcpy( char *dst, const char *src, size_t size);
 size_t	strlcat(char *dst, const char *src, size_t size);
 int	ft_strncmp( const char * str1, const char * str2, size_t num);
@@ -38,7 +37,6 @@ char	*ft_strjoin(char const *s1, char const *s2);
 char    *ft_strtrim(char const *s1, char const *set);
 char    *ft_strchr( const char *s, int c);
 char	*ft_substr(char const *s, unsigned int start, size_t len);
-char    *strrchr( const char *s, int c);
 char    **ft_split(char const *s, char c);
 char    *ft_itoa(int n);
 char	*ft_strmapi(char const *s, char (*f)(unsigned int, char));
@@ -62,8 +60,8 @@ int	ft_isalnum(int c);
 void	*ft_calloc( size_t nmemb, size_t size);
 void	ft_bzero(void *string, size_t n);
 int	ft_atoi( const char *nptr);
-unsigned int ft_lstsize(t_list *lst);
 t_list *ft_lstlast(t_list *lst);
 void ft_lstadd_back(t_list **lst, t_list *new);
+char	*ft_strdup( const char *s);
 
 #endif
