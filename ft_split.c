@@ -12,7 +12,7 @@
 
 #include "libft.h"
 
-size_t	ft_word_counter(char const *s, char c)
+static size_t	ft_word_counter(char const *s, char c)
 {
 	size_t	index;
 	size_t	counter;
@@ -37,7 +37,7 @@ size_t	ft_word_counter(char const *s, char c)
 	return (counter);
 }
 
-char	*ft_allocating(char const *s, char c, size_t sub_index)
+static char	*ft_allocating(char const *s, char c, size_t sub_index)
 {
 	size_t	lenght;
 
@@ -47,7 +47,7 @@ char	*ft_allocating(char const *s, char c, size_t sub_index)
 	return (ft_substr(s, sub_index, (lenght - sub_index)));
 }
 
-size_t	ft_subindex(char const *s, char c, size_t sub_index)
+static size_t	ft_subindex(char const *s, char c, size_t sub_index)
 {
 	size_t	index;
 
@@ -57,7 +57,7 @@ size_t	ft_subindex(char const *s, char c, size_t sub_index)
 	return (index);
 }
 
-char	**ft_remove(char **pointer, size_t index)
+static char	**ft_remove(char **pointer, size_t index)
 {
 	size_t	sub_index;
 

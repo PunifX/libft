@@ -12,14 +12,14 @@
 
 #include "libft.h"
 
-char	ft_putnmbr(long n)
+static char	ft_putnmbr(long n)
 {
 	if (n < 0)
 		n *= -1;
 	return (n % 10);
 }
 
-int	ft_check_lenght(int n)
+static int	ft_check_lenght(int n)
 {
 	size_t	lenght;
 
@@ -29,7 +29,7 @@ int	ft_check_lenght(int n)
 	return (lenght);
 }
 
-int	ft_lenght_calculation(int n)
+static int	ft_lenght_calculation(int n)
 {
 	size_t	lenght;
 	int		temp_number;

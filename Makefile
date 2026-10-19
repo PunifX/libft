@@ -50,7 +50,7 @@ all: $(NAME)
 
 $(NAME): $(OBJS)
 	$(AR) $(NAME) $(OBJS)
-%.o: %.c
+%.o: %.c libft.h
 	$(CC) -c $(CFLAGS) $< -o $@
 clean:
 	rm -f $(OBJS)

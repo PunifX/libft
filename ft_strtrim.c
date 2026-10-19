@@ -12,7 +12,7 @@
 
 #include "libft.h"
 
-size_t	ft_findmin(char const *s1, char const *set)
+static size_t	ft_findmin(char const *s1, char const *set)
 {
 	size_t	index;
 
@@ -22,7 +22,7 @@ size_t	ft_findmin(char const *s1, char const *set)
 	return (index);
 }
 
-size_t	ft_findmax(char const *s1, char const *set, size_t lenght)
+static size_t	ft_findmax(char const *s1, char const *set, size_t lenght)
 {
 	while (lenght > 0 && ft_strchr(set, s1[lenght]))
 		lenght--;
