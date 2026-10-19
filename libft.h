@@ -60,10 +60,11 @@ int	ft_isalnum(int c);
 void	*ft_calloc( size_t nmemb, size_t size);
 void	ft_bzero(void *string, size_t n);
 int	ft_atoi( const char *nptr);
-t_list *ft_lstlast(t_list *lst);
+t_list	*ft_lstlast(t_list *lst);
 void	ft_lstadd_back(t_list **lst, t_list *new);
 char	*ft_strdup( const char *s);
 void	ft_lstclear(t_list **lst, void (*del)(void *));
 void	ft_lstiter(t_list *lst, void (*f)(void *));
+t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *));
 
 #endif
