@@ -28,3 +28,13 @@ void	*ft_memset(void *s, int c, size_t n)
 	}
 	return (s);
 }
+/*
+int main()
+{
+	int i = 1;
+	void *p = &i;
+	ft_memset(p, 1337, 1);
+	//ft_memset(p + 1, 5, 1);
+	printf("%d",i);
+}
+*/
