@@ -22,7 +22,6 @@ typedef struct s_list
 	struct s_list	*next;
 }					t_list;
 
-int	main();
 void				ft_lstdelone(t_list *lst, void (*del)(void *));
 int					ft_toupper(int c);
 int					ft_tolower(int c);

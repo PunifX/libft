@@ -12,7 +12,8 @@
 
 #include "libft.h"
 
-static size_t	ft_copy(size_t index, size_t lenghts, char *pointer, char const *source)
+static size_t	ft_copy(size_t index, size_t lenghts, char *pointer,
+		char const *source)
 {
 	while (index < lenghts)
 	{

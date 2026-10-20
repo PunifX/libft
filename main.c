@@ -1,9 +1,9 @@
-#include <stdio.h>
-#include <string.h>
 #include <ctype.h>
-#include <stdlib.h>
-#include <limits.h>
 #include <fcntl.h>
+#include <limits.h>
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
 #include <unistd.h>
 #ifdef __linux__
 # include <bsd/string.h>
@@ -116,8 +116,8 @@ static void	test_mem(void)
 		"memchr past nul");
 	check(ft_memchr("abc", 'z', 3) == NULL, "memchr miss");
 	check(ft_memchr("abc", 'c', 2) == NULL, "memchr n limit");
-	check(SGN(ft_memcmp("ab\200", "ab\1", 3))
-		== SGN(memcmp("ab\200", "ab\1", 3)), "memcmp unsigned");
+	check(SGN(ft_memcmp("ab\200", "ab\1", 3)) == SGN(memcmp("ab\200", "ab\1",
+				3)), "memcmp unsigned");
 	check(ft_memcmp("abc", "abd", 0) == 0, "memcmp n=0");
 }
 
@@ -135,15 +135,15 @@ static void	test_str(void)
 	{
 		memset(d1, 'x', 20);
 		memset(d2, 'x', 20);
-		check(strlcpy(d1, "hello", sizes[i])
-			== ft_strlcpy(d2, "hello", sizes[i]), "strlcpy ret");
+		check(strlcpy(d1, "hello", sizes[i]) == ft_strlcpy(d2, "hello",
+				sizes[i]), "strlcpy ret");
 		check(memcmp(d1, d2, 20) == 0, "strlcpy buf");
 		memset(d1, 'x', 20);
 		memset(d2, 'x', 20);
 		strcpy(d1, "ab");
 		strcpy(d2, "ab");
-		check(strlcat(d1, "hello", sizes[i])
-			== ft_strlcat(d2, "hello", sizes[i]), "strlcat ret");
+		check(strlcat(d1, "hello", sizes[i]) == ft_strlcat(d2, "hello",
+				sizes[i]), "strlcat ret");
 		check(memcmp(d1, d2, 20) == 0, "strlcat buf");
 		i++;
 	}
@@ -174,7 +174,7 @@ static void	test_str(void)
 static void	test_atoi_calloc(void)
 {
 	char	*t[] = {"  -42abc", "+7", "2147483647", "-2147483648", "", "abc",
-		"\t\n 12 3", "--1", "+-1", "0", NULL};
+			"\t\n 12 3", "--1", "+-1", "0", NULL};
 	int		i;
 	char	*p;
 	int		k;

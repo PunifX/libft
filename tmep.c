@@ -1,25 +1,34 @@
+#include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
-#include <stdio.h>
-void	*ftmemcpy(void *dest, const void *src, size_t n)
+
+size_t	ftstrlcpy(void *dest, const void *src, size_t n)
 {
+	size_t lenght;
 	size_t	index;
 
-	index = 0;
 	if (!dest || !src)
-		return (NULL);
-	while (index < n)
+		return (0);
+	index = 0;
+	lenght = strlen((unsigned char *)src);
+	if (n > 0)
 	{
-		((unsigned char *)dest)[index] = ((const unsigned char *)src)[index];
-		index++;
+		while (((unsigned char *)dest)[index] && index < n - 1)
+		{
+			((unsigned char *)dest)[index] = ((unsigned char *)src)[index + lenght];
+			index++;
+		}
+		if (index < n)
+			((unsigned char *)dest)[index] = '\0';
 	}
-	return (dest);
+	return (lenght + index);
 }
 
-int	main()
+int	main(void)
 {
-	char buffer[] = "yassine";
-	char buffer2[10];
-	ftmemcpy(buffer2,buffer,3);
-	printf("%.3s",buffer2);
+	char	buffer[] = "yassine salam";
+	char	buffer2[20];
+	ftstrlcpy(buffer2, buffer, 20);
+	printf("%s", buffer);
+	printf("%ld",ftstrlcpy(buffer2, buffer, 20));
 }

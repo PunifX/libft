@@ -12,7 +12,8 @@
 
 #include "libft.h"
 
-static t_list	*ft_lstmap_node(t_list *node, void *(*f)(void *), void (*del)(void *))
+static t_list	*ft_lstmap_node(t_list *node, void *(*f)(void *),
+		void (*del)(void *))
 {
 	void	*content;
 	t_list	*new_node;
