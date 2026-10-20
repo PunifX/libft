@@ -18,10 +18,8 @@ size_t	ft_strlcpy(char *dst, const char *src, size_t size)
 	size_t	index;
 
 	index = 0;
-	lenght = 0;
-	while (src[lenght])
-		lenght++;
-	if (size == 0)
+	lenght = ft_strlen(src);
+	if (!size)
 		return (lenght);
 	while (index < size - 1 && src[index])
 	{
