@@ -19,7 +19,7 @@ size_t	ft_strlcat(char *dst, const char *src, size_t size)
 	size_t	index;
 
 	lenght_source = ft_strlen(src);
-	lenght_dest = ft_strlen(dst);
+	lenght_dest = 0;
 	index = 0;
 	if (!size)
 		return (lenght_source);
