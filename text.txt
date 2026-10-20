@@ -1,1 +1,0 @@
-ls ft_lst*.c  | sed 's/$/ \\/'
