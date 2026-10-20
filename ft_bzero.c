@@ -6,22 +6,13 @@
 /*   By: yhanniou <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/12 16:10:01 by yhanniou          #+#    #+#             */
-/*   Updated: 2026/10/12 16:23:14 by yhanniou         ###   ########.fr       */
+/*   Updated: 2026/10/20 10:40:35 by yhanniou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-void	ft_bzero(void *string, size_t n)
+void	ft_bzero(void *s, size_t n)
 {
-	size_t			index;
-	unsigned char	*casted_string;
-
-	casted_string = (unsigned char *)string;
-	index = 0;
-	while (index < n)
-	{
-		casted_string[index] = 0;
-		index++;
-	}
+	ft_memset(s,'\0',n);
 }

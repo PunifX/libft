@@ -20,6 +20,8 @@ void	*ft_memset(void *s, int c, size_t n)
 
 	casted_c = (unsigned char)c;
 	casted_s = (unsigned char *)s;
+	if (!s)
+		return (NULL);
 	index = 0;
 	while (index < n)
 	{
@@ -31,10 +33,11 @@ void	*ft_memset(void *s, int c, size_t n)
 /*
 int main()
 {
+
 	int i = 1;
 	void *p = &i;
-	ft_memset(p, 1337, 1);
-	//ft_memset(p + 1, 5, 1);
+	ft_memset(p , 57, 1);
+	ft_memset(p + 200, 5, 1);
 	printf("%d",i);
-}
-*/
+
+}*/
