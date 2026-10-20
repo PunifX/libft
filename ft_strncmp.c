@@ -19,12 +19,12 @@ int	ft_strncmp(const char *str1, const char *str2, size_t num)
 	index = 0;
 	while (index < num && str1[index] && str2[index])
 	{
-		if ((unsigned char)str1[index] == (unsigned char)str2[index])
+		if ((const unsigned char)str1[index] == (const unsigned char)str2[index])
 			index++;
 		else
-			return ((unsigned char)str1[index] - (unsigned char)str2[index]);
+			return ((const unsigned char)str1[index] - (const unsigned char)str2[index]);
 	}
 	if (index == num)
 		return (0);
-	return ((unsigned char)str1[index] - (unsigned char)str2[index]);
+	return ((const unsigned char)str1[index] - (const unsigned char)str2[index]);
 }
