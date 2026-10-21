@@ -19,10 +19,10 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 	size_t	lenght;
 	size_t	smaller_lenght;
 
-	lenght = 0;
 	index = 0;
-	while (s[lenght])
-		lenght++;
+	if (!s)
+		return (NULL);
+	lenght = ft_strlen(s);
 	if (lenght <= start)
 		smaller_lenght = 0;
 	else
