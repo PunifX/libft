@@ -3,40 +3,41 @@
 #include <stdio.h>
 #include <ctype.h>
 
-char *ft_substr(char const *s, unsigned int start, size_t len)
+char *ft_strjoin(char const *s1, const char *s2)
 {
-	char	*pointer;
 	size_t	index;
-	size_t	min_str;
-	size_t	len_str;
+	size_t	len_s1;
+	size_t	len_s2;
+	char	*pointer;
 
-	index = 0;
-	if (!s)
+	if (!s1 || !s2)
 		return (NULL);
-	len_str = strlen(s);
-	if (start >= len_str)
-		min_str = 0;
-	else if(len_str - start <= len )
-		min_str = len_str - start;
-	else
-		min_str = len;
-	pointer = malloc(sizeof( * pointer) * (min_str + 1));
+	len_s1 = strlen(s1);
+	len_s2 = strlen(s2);
+	index = 0;
+	pointer = malloc(sizeof( *pointer) *(len_s1 + len_s2 + 1));
 	if (!pointer)
-		return(NULL);
-	while (index < min_str)
+		return (NULL);
+	while(index < len_s1)
 	{
-		pointer[index] = s[start + index];
+		pointer[index] = s1[index];
 		index++;
 	}
-	pointer[index] = '\0';
-	return pointer;
+	index = 0;
+	while (index < len_s2)
+	{
+		pointer[len_s1 + index] = s2[index];
+		index++;
+	}
+	pointer[len_s1 + index] = '\0';
+	return (pointer);	
 }
 
 int	main()
 {
 	char	*pointer;
 
-	pointer = ft_substr(NULL, 3, 3);
+	pointer = ft_strjoin(NULL,NULL);
 	printf("%s",pointer);
 	free(pointer);
 	pointer = NULL;
