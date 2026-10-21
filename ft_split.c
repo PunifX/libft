@@ -98,28 +98,3 @@ char	**ft_split(char const *s, char c)
 	pointer[index] = NULL;
 	return (pointer);
 }
-/*
-int	main(void)
-{
-
-	char **buffer;
-	int	i;
-
-	i = 0;
-	buffer = ft_split(NULL,' ');
-
-	while (buffer[i])
-	{
-		printf("%s\n",buffer[i]);
-		i++;
-	}
-	i = 0;
-	while (buffer[i])
-	{
-		free(buffer[i]);
-		buffer[i] = (NULL);
-		i++;
-	}
-	free(buffer);
-	buffer = NULL;
-}*/
