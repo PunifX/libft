@@ -69,15 +69,3 @@ char	*ft_itoa(int n)
 		pointer[lenght] = n + '0';
 	return (pointer);
 }
-
-/*
-int	main(void)
-{
-	char	*pointer;
-
-	pointer = ft_itoa(-2147483338);
-	printf("%s",pointer);
-	free(pointer);
-	pointer = NULL;
-}
-*/
