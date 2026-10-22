@@ -47,17 +47,3 @@ char	*ft_strtrim(char const *s1, char const *set)
 	pointer = ft_substr(s1, min, max + 1 - min);
 	return (pointer);
 }
-/*
-#include <stdio.h>
-
-int	main(void)
-{
-	char	buffer1[] = "teset";
-	char	buffer2[] = "te";
-	char	*pointer;
-
-	pointer = ft_strtrim(buffer1,buffer2);
-	printf("%s", pointer);
-	free(pointer);
-	pointer = NULL;
-}*/
