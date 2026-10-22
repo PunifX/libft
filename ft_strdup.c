@@ -3,7 +3,7 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strdup.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: yhanniou <marvin@42.fr>                    +#+  +:+       +#+        */
+/*   By: yhanniou <yhanniou@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/14 12:00:49 by yhanniou          #+#    #+#             */
 /*   Updated: 2026/10/14 12:24:17 by yhanniou         ###   ########.fr       */

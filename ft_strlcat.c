@@ -3,7 +3,7 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strlcat.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: yhanniou <marvin@42.fr>                    +#+  +:+       +#+        */
+/*   By: yhanniou <yhanniou@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/13 15:49:23 by yhanniou          #+#    #+#             */
 /*   Updated: 2026/10/14 18:19:56 by yhanniou         ###   ########.fr       */

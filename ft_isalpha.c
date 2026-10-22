@@ -3,7 +3,7 @@
 /*                                                        :::      ::::::::   */
 /*   ft_isalpha.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: yhanniou <marvin@42.fr>                    +#+  +:+       +#+        */
+/*   By: yhanniou <yhanniou@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/12 11:10:52 by yhanniou          #+#    #+#             */
 /*   Updated: 2026/10/12 12:20:59 by yhanniou         ###   ########.fr       */

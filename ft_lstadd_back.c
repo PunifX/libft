@@ -3,7 +3,7 @@
 /*                                                        :::      ::::::::   */
 /*    ft_lstadd_back.c                                  :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: yhanniou <marvin@42.fr>                    +#+  +:+       +#+        */
+/*   By: yhanniou <yhanniou@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/19 09:10:07 by yhanniou          #+#    #+#             */
 /*   Updated: 2026/10/19 09:10:11 by yhanniou         ###   ########.fr       */
