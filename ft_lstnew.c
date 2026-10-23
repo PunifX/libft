@@ -6,7 +6,7 @@
 /*   By: yhanniou <yhanniou@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/19 08:57:40 by yhanniou          #+#    #+#             */
-/*   Updated: 2026/10/23 08:45:13 by yhanniou         ###   ########.fr       */
+/*   Updated: 2026/10/23 11:22:44 by yhanniou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,4 +23,3 @@ t_list	*ft_lstnew(void *content)
 	new_list->next = NULL;
 	return (new_list);
 }
-

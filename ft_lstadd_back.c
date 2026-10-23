@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*    ft_lstadd_back.c                                  :+:      :+:    :+:   */
+/*   ft_lstadd_back.c                                   :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: yhanniou <yhanniou@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/19 09:10:07 by yhanniou          #+#    #+#             */
-/*   Updated: 2026/10/19 09:10:11 by yhanniou         ###   ########.fr       */
+/*   Updated: 2026/10/23 10:39:03 by yhanniou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,24 +26,3 @@ void	ft_lstadd_back(t_list **lst, t_list *new)
 		list->next = new;
 	}
 }
-/*
-int	main(void)
-{
-	t_list	node1;
-	t_list	node2;
-	t_list	node3;
-	t_list	*head;
-
-	head = &node1;
-	node1.content = "node1";
-	node1.next = &node2;
-	node2.content = "node2";
-	node2.next = NULL;
-	node3.content = "node3";
-	node3.next = NULL;
-	printf("%u\n",ft_lstsize(head));
-	ft_lstadd_back(&head, &node3);
-	printf("%u\n",ft_lstsize(head));
-	printf("%s",(char *)node2.next->content);
-}
-*/
