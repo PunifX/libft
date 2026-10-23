@@ -80,6 +80,22 @@ void	ft_lstclear(t_list **lst,void (*del)(void *))
 	*lst = NULL;	
 }
 
+void	ft_lstiter(t_list *lst, void (*f)(void *))
+{
+	t_list *temp;
+
+
+	if(!lst || !f)
+		return ;
+	while(lst)
+	{
+		temp = lst->next;
+		f(lst->content);
+		lst = temp;
+	}
+	return ;
+}
+
 void	del(void *content)
 {
 	free(content);
