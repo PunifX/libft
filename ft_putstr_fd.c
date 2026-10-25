@@ -14,7 +14,7 @@
 
 void	ft_putstr_fd(char *s, int fd)
 {
-	int	index;
+	size_t	index;
 
 	index = 0;
 	if (!s)
@@ -25,16 +25,4 @@ void	ft_putstr_fd(char *s, int fd)
 		index++;
 	}
 }
-/*
-int	main(void)
-{
-	int		fd;
-	char	s[] = "test";
 
-	fd = open ("test.txt", O_WRONLY | O_CREAT , 0644);
-	if (fd >= 0)
-		ft_putstr_fd(s, fd);
-	close(fd);
-	return (1);
-}
-*/

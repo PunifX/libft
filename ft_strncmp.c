@@ -21,7 +21,7 @@ int	ft_strncmp(const char *str1, const char *str2, size_t num)
 	casted_str1 = (const unsigned char *)str1;
 	casted_str2 = (const unsigned char *)str2;
 	index = 0;
-	while (index < num && casted_str1[index] && str2[index])
+	while (index < num && casted_str1[index] && casted_str2[index])
 	{
 		if (casted_str1[index] == casted_str2[index])
 			index++;
