@@ -15,8 +15,8 @@
 char	*ft_strrchr(const char *s, int c)
 {
 	size_t			index;
-	const char	*adress;
-	char		casted_c;
+	const char		*adress;
+	char			casted_c;
 
 	index = 0;
 	adress = NULL;
