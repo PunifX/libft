@@ -1,8 +1,5 @@
 NAME = libft.a
-CC = cc
-AR = ar rcs
-CFLAGS = -Wall -Wextra -Werror
-SRCS = ft_atoi.c \
+SRC = ft_atoi.c \
 	ft_bzero.c \
 	ft_calloc.c \
 	ft_isalnum.c \
@@ -45,16 +42,23 @@ SRCS = ft_atoi.c \
 	ft_substr.c \
 	ft_tolower.c \
 	ft_toupper.c
-OBJS = $(SRCS:.c=.o)
+OBJS = $(SRC:.c=.o)
+AR = ar rsc
+CC = cc 
+FLAGS = -Wall -Wextra -Werror
+
 all: $(NAME)
 
-$(NAME): $(OBJS)
+$(NAME):$(OBJS)
 	$(AR) $(NAME) $(OBJS)
-%.o: %.c libft.h
-	$(CC) -c $(CFLAGS) $< -o $@
+
+%.o:%.c libft.h
+	$(CC) $(FLAGS) -c $< -o $@
+
 clean:
 	rm -f $(OBJS)
-fclean: clean
+fclean:clean
 	rm -f $(NAME)
-re : fclean all
-.PHONY: clean all fclean re
+re:fclean all
+
+.PHONY:re all clean fclean
