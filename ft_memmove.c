@@ -15,25 +15,23 @@
 void	*ft_memmove(void *dest, const void *src, size_t n)
 {
 	size_t				index;
-	unsigned char		*casted_destination;
-	const unsigned char	*casted_source;
 
-	casted_destination = (unsigned char *)dest;
-	casted_source = (const unsigned char *)src;
 	index = 0;
-	if (casted_destination < casted_source)
+	if ((unsigned char *)dest < (const unsigned char *)src)
 	{
 		while (index < n)
 		{
-			casted_destination[index] = casted_source[index];
+			((unsigned char *)dest)[index]
+				= ((const unsigned char *)src)[index];
 			index++;
 		}
 	}
-	else if (casted_destination > casted_source)
+	else if ((unsigned char *)dest > (const unsigned char *)src)
 	{
 		while (n > 0)
 		{
-			casted_destination[n - 1] = casted_source[n - 1];
+			((unsigned char *)dest)[n - 1]
+				= ((const unsigned char *)src)[n - 1];
 			n--;
 		}
 	}

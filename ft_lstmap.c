@@ -19,8 +19,6 @@ static t_list	*ft_lstmap_node(t_list *node, void *(*f)(void *),
 	t_list	*new_node;
 
 	content = f(node->content);
-	if (!content)
-		return (NULL);
 	new_node = ft_lstnew(content);
 	if (!new_node)
 	{

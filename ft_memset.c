@@ -20,8 +20,6 @@ void	*ft_memset(void *s, int c, size_t n)
 
 	casted_c = (unsigned char)c;
 	casted_s = (unsigned char *)s;
-	if (!s)
-		return (NULL);
 	index = 0;
 	while (index < n)
 	{
