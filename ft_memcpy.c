@@ -19,7 +19,7 @@ void	*ft_memcpy(void *dest, const void *src, size_t n)
 	index = 0;
 	while (index < n)
 	{
-		((unsigned char *)dest)[index] = ((const unsigned char *)src)[index];
+		((char *)dest)[index] = ((const char *)src)[index];
 		index++;
 	}
 	return (dest);

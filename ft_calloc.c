@@ -14,7 +14,7 @@
 
 void	*ft_calloc(size_t nmemb, size_t size)
 {
-	unsigned char	*pointer;
+	char	*pointer;
 	size_t			total;
 
 	total = size * nmemb;

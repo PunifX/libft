@@ -21,8 +21,8 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 	{
 		while (index < n)
 		{
-			((unsigned char *)dest)[index]
-				= ((const unsigned char *)src)[index];
+			((char *)dest)[index]
+				= ((const char *)src)[index];
 			index++;
 		}
 	}
@@ -30,25 +30,10 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 	{
 		while (n > 0)
 		{
-			((unsigned char *)dest)[n - 1]
-				= ((const unsigned char *)src)[n - 1];
+			((char *)dest)[n - 1]
+				= ((const char *)src)[n - 1];
 			n--;
 		}
 	}
 	return (dest);
-}
-#include<stdio.h>
-int	main()
-{
-
-	char	buffer[] = "yassine";
-
-	ft_memmove(buffer + 3,buffer, 4);
-	printf("%s\n",buffer);
-	//"y eniss";
-	//"yas enisnadi bzf";
-	char	buffer2[] = "yassine";
-	ft_memcpy(buffer2 + 3,buffer2 , 4);
-	//"yassineineinnadi bzf"
-	printf("%s\n",buffer2);
 }

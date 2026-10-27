@@ -30,16 +30,3 @@ void	ft_putnbr_fd(int n, int fd)
 		ft_putnbr_fd((n / 10), fd);
 	ft_putchar_fd(((n % 10) + '0'), fd);
 }
-/*
-int	main(void)
-{
-	int fd;
-
-	fd = open ("test.txt", O_CREAT | O_WRONLY , 0644);
-	if (fd >= 0)
-	{
-		ft_putnbr_fd(1,fd);
-		close(fd);
-	}
-	return (0);
-}*/
