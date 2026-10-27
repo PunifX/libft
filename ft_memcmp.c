@@ -15,11 +15,11 @@
 int	ft_memcmp(const void *s1, const void *s2, size_t n)
 {
 	size_t				index;
-	char	*casted_s1;
-	char	*casted_s2;
+	const unsigned char	*casted_s1;
+	const unsigned char	*casted_s2;
 
-	casted_s1 = (char *)s1;
-	casted_s2 = (char *)s2;
+	casted_s1 = (const unsigned char *)s1;
+	casted_s2 = (const unsigned char *)s2;
 	index = 0;
 	while (index < n)
 	{
@@ -31,12 +31,3 @@ int	ft_memcmp(const void *s1, const void *s2, size_t n)
 	return (0);
 }
 
-#include <stdio.h>
-
-int	main()
-{
-	char test[] = {200, 'a'};
-	char t[] = {100};
-	printf("%d",ft_memcmp(test, t,1));
-
-}

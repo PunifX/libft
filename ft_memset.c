@@ -16,23 +16,15 @@ void	*ft_memset(void *s, int c, size_t n)
 {
 	size_t			index;
 	unsigned char	*casted_s;
-	//unsigned char	casted_c;
+	unsigned char	casted_c;
 
-	//casted_c = (unsigned char)c;
+	casted_c = (unsigned char)c;
 	casted_s = (unsigned char *)s;
 	index = 0;
 	while (index < n)
 	{
-		((char *)s)[index] = c;
+		casted_s[index] = casted_c;
 		index++;
 	}
 	return (s);
-}
-#include <stdio.h>
-int	main()
-{
-	char	buffer[] = "yassine";
-	ft_memset(buffer, -256 + 'l',4);
-	printf("%s",buffer);
-
 }

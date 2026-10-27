@@ -14,12 +14,10 @@
 
 void	*ft_calloc(size_t nmemb, size_t size)
 {
-	size_t			index;
 	unsigned char	*pointer;
 	size_t			total;
 
 	total = size * nmemb;
-	index = 0;
 	if (nmemb != 0 && size != total / nmemb)
 		return (NULL);
 	if (total == 0)
@@ -27,10 +25,6 @@ void	*ft_calloc(size_t nmemb, size_t size)
 	pointer = malloc(total);
 	if (!pointer)
 		return (NULL);
-	while (index < total)
-	{
-		pointer[index] = 0;
-		index++;
-	}
+	ft_bzero(pointer,total);
 	return (pointer);
 }
