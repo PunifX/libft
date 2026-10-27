@@ -15,8 +15,8 @@
 void	*ft_memset(void *s, int c, size_t n)
 {
 	size_t			index;
-	char	*casted_s;
-	char	casted_c;
+	char			*casted_s;
+	char			casted_c;
 
 	casted_c = (char)c;
 	casted_s = (char *)s;

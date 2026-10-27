@@ -15,7 +15,7 @@
 void	*ft_calloc(size_t nmemb, size_t size)
 {
 	char	*pointer;
-	size_t			total;
+	size_t	total;
 
 	total = size * nmemb;
 	if (nmemb != 0 && size != total / nmemb)
@@ -25,6 +25,6 @@ void	*ft_calloc(size_t nmemb, size_t size)
 	pointer = malloc(total);
 	if (!pointer)
 		return (NULL);
-	ft_bzero(pointer,total);
+	ft_bzero(pointer, total);
 	return (pointer);
 }

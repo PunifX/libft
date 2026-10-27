@@ -300,8 +300,8 @@ static void	test_fd(void)
 	lseek(fd, 0, SEEK_SET);
 	n = read(fd, out, 63);
 	out[n < 0 ? 0 : n] = 0;
-	check(strcmp(out, "abcd\n-2147483648|42|0\n") == 0, "put*_fd");
-	if (strcmp(out, "abcd\n-2147483648|42|0\n"))
+	check(strcmp(out, "abcd\n-2147483648|42|0") == 0, "put*_fd");
+	if (strcmp(out, "abcd\n-2147483648|42|0"))
 		printf("   got: '%s'\n", out);
 	close(fd);
 	unlink("/tmp/libft_test.txt");

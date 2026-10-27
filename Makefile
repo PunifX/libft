@@ -42,6 +42,7 @@ SRC = ft_atoi.c \
 	ft_substr.c \
 	ft_tolower.c \
 	ft_toupper.c
+	
 OBJS = $(SRC:.c=.o)
 AR = ar rsc
 CC = cc 

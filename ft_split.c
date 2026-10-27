@@ -82,7 +82,7 @@ char	**ft_split(char const *s, char c)
 	words = ft_word_counter(s, c);
 	index = 0;
 	sub_index = 0;
-	pointer = malloc((sizeof(* pointer)) * (words + 1));
+	pointer = malloc((sizeof(*pointer)) * (words + 1));
 	if (!pointer)
 		return (NULL);
 	while (index < words)

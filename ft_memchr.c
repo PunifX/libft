@@ -15,8 +15,8 @@
 void	*ft_memchr(const void *s, int c, size_t n)
 {
 	size_t				index;
-	const char	*casted_string;
-	char		casted_c;
+	const char			*casted_string;
+	char				casted_c;
 
 	index = 0;
 	casted_string = (const char *)s;
