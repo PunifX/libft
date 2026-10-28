@@ -12,7 +12,7 @@
 
 #include "libft.h"
 
-int	ft_check_sign(const char *nptr, size_t *index)
+static int	ft_check_sign(const char *nptr, size_t *index)
 {
 	if (nptr[*index] == '-' || nptr[*index] == '+')
 	{
