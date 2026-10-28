@@ -12,30 +12,48 @@
 
 #include "libft.h"
 
+int	ft_check_sign(const char *nptr, size_t *index)
+{
+	if (nptr[*index] == '-' || nptr[*index] == '+')
+	{
+		if (nptr[*index] == '-')
+		{
+			(*index)++;
+			return (-1);
+		}
+		else
+		{
+			(*index)++;
+			return (1);
+		}
+	}
+	return (1);
+}
+
 int	ft_atoi(const char *nptr)
 {
-	int		number;
-	size_t	index;
-	int		sign;
+	long		number;
+	size_t		index;
+	int			sign;
 
-	sign = 1;
 	number = 0;
 	index = 0;
 	while ((nptr[index] >= 9 && nptr[index] <= 13) || (nptr[index] == 32))
 		index++;
-	if (nptr[index] == '-' || nptr[index] == '+')
+	sign = ft_check_sign(nptr, &index);
+	while (nptr[index] >= 48 && nptr[index] <= 57)
 	{
-		if (nptr[index] == '-')
-			sign *= -1;
+		if (number > 9223372036854775807 / 10
+			|| (number == 9223372036854775807 / 10
+				&& (nptr[index] - '0') > 7))
+		{
+			if (sign == 1)
+				return (-1);
+			else
+				return (0);
+		}
+		number = number * 10 + (nptr[index] - '0');
 		index++;
 	}
-	while (nptr[index])
-	{
-		if (nptr[index] >= 48 && nptr[index] <= 57)
-			number = number * 10 + (nptr[index] - '0');
-		else
-			return (number * sign);
-		index++;
-	}
-	return (number * sign);
+	return ((int)(number * sign));
 }
