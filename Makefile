@@ -45,7 +45,7 @@ SRC = ft_atoi.c \
 	
 OBJS = $(SRC:.c=.o)
 AR = ar rsc
-CC = cc 
+CC = cc
 FLAGS = -Wall -Wextra -Werror
 
 all: $(NAME)

@@ -15,6 +15,7 @@ static int	g_fail;
 
 #define SGN(x) (((x) > 0) - ((x) < 0))
 
+
 static void	check(int ok, const char *name)
 {
 	if (!ok)
