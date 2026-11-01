@@ -14,13 +14,13 @@
 
 void	*ft_memchr(const void *s, int c, size_t n)
 {
-	size_t				index;
-	const char			*casted_string;
-	char				casted_c;
+	size_t						index;
+	const unsigned char			*casted_string;
+	unsigned char				casted_c;
 
 	index = 0;
-	casted_string = (const char *)s;
-	casted_c = (char)c;
+	casted_string = (const unsigned char *)s;
+	casted_c = (unsigned char)c;
 	while (index < n)
 	{
 		if (casted_string[index] == casted_c)

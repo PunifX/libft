@@ -79,6 +79,8 @@ char	**ft_split(char const *s, char c)
 	size_t	sub_index;
 	char	**pointer;
 
+	if (!s)
+		return (NULL);
 	words = ft_word_counter(s, c);
 	index = 0;
 	sub_index = 0;

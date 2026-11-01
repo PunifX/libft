@@ -16,7 +16,7 @@ void	ft_striteri(char *s, void (*f)(unsigned int, char *))
 {
 	size_t	index;
 
-	if (!s)
+	if (!s || !f)
 		return ;
 	index = 0;
 	while (s[index])

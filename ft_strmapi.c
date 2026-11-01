@@ -18,7 +18,7 @@ char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 	size_t	index;
 	char	*pointer;
 
-	if (!s)
+	if (!s || !f)
 		return (NULL);
 	lenght = ft_strlen(s);
 	pointer = malloc(sizeof(*pointer) * (lenght + 1));
